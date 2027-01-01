@@ -1,6 +1,10 @@
 # KalisO OS
 
 <p align="center">
+  <img src="logo.png" alt="Логотип KalisO" width="220">
+</p>
+
+<p align="center">
   <strong>Независимая операционная система нового поколения</strong>
 </p>
 
